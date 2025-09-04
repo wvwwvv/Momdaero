@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "914024389056",
+    "firebase_url": "https://week09-40eb3be1-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "week09-40eb3be1",
+    "storage_bucket": "week09-40eb3be1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:914024389056:android:f1eb0fd2ba093d70dc1025",
+        "android_client_info": {
+          "package_name": "com.example.momdaero"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfGv_qC6YsIG4ZfUblrx17Wj6mjbo9iVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
